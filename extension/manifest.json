@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "نمونه اولیه مهندس عظیمی — جعبه‌ابزار محاسبات ساختمان",
+  "short_name": "مهندس عظیمی",
+  "version": "1.0.0",
+  "description": "جعبه‌ابزار محاسبات هندسی و اجرایی ساختمان با ۱۰ ابزار دقیق و شماتیک SVG (باز شدن در تب کامل)",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "باز کردن جعبه‌ابزار مهندس عظیمی در تب جدید",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["tabs"]
+}
